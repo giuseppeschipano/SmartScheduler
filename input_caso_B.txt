@@ -1,0 +1,11 @@
+# SmartScheduler - File di input - CASO B (13 standard + 7 specializzati)
+# Una riga per lavoratore: ID;NOME;FRASE IN LINGUAGGIO NATURALE
+# ID 0-12 = standard, ID 13-19 = specializzati
+# I lavoratori non elencati qui sono creati senza preferenze.
+0;Std-A;Preferisco le mattine ed evito le notti quando posso.
+1;Std-B;Non voglio assolutamente i giorni festivi.
+3;Std-D;Preferisco il pomeriggio e non amo i festivi.
+5;Std-F;Vorrei la domenica libera.
+13;Spec-E;Tengo molto a evitare le notti.
+14;Spec-F;Non sopporto i festivi e preferisco le mattine.
+16;Spec-G;Faccio volentieri le notti.

@@ -1,0 +1,68 @@
+========================================================================
+SMARTSCHEDULER - SCHEDULE FINALE - CASO A
+Orizzonte: 7 dicembre 2026 - 6 gennaio 2027 (31 giorni)
+Turni: M=mattina(8-14) P=pomeriggio(14-20) N=notte(20-8) .=riposo
+========================================================================
+
+------------------------------------------------------------------------
+PREFERENZE ESPRESSE (linguaggio naturale -> estrazione LLM)
+------------------------------------------------------------------------
+  A: "Preferisco i turni mattutini ed evito le notti quando possibile."
+      -> desidera turno mattina (intensita' 3)
+      -> evita turno notte (intensita' 2)
+  B: "Non voglio assolutamente lavorare nei giorni festivi."
+      -> evita festivi (intensita' 5)
+  C: "Mi adatto a tutto, non ho preferenze particolari."
+      -> nessuna preferenza estratta
+  D: "Preferisco il pomeriggio e vorrei evitare i giorni festivi."
+      -> desidera turno pomeriggio (intensita' 3)
+      -> evita festivi (intensita' 4)
+  E: "Tengo molto a fare le mattine e non amo le notti."
+      -> desidera turno mattina (intensita' 5)
+      -> evita turno notte (intensita' 4)
+  F: "Vorrei il sabato libero quando possibile."
+      -> desidera giorno libero (intensita' 2)
+  G: "Faccio volentieri le notti ma preferisco evitare i festivi."
+      -> evita festivi (intensita' 4)
+      -> desidera turno notte (intensita' 3)
+
+       0123456789012345678901234567890
+        *                **     *    *   (* = giorno festivo)
+  A              PP.PMMMMMMMN..MN..MM.MPMN..MM.P
+  B              P.N..PPN..MMPMMPMN..PM.MN..MPN.
+  C              .MMPMN..N..PMPPMN..PMPN..N..PN.
+  D              M.PPPPM.PPPPN..PN..PN..MMPMMN..
+  E              P.PPPPMPMM.MMMMPP.PMMPP.PM.P.MM
+  F              MPMN..PMPPN..PPPM.N..PMPPN..N..
+  G              N..N..N..PPPPPN..N..PPMN..PMMN.
+  W7             N..MPMPPPN..N..N..PPPN..MPN..N.
+  W8             MPPMP.MN..N..PN..PMMPMMN..N..PM
+  W9             PMN..N..N..MPN..PPPN..N..PMP.MN
+  W10            PN..P.N..PMN..PMPMN..N..PPMM.PN
+  W11            MPMPN..P..PPPN..PMMPN..PPPMN..P
+  W12            PN..N..PPN..MMN..PPN..PP.MPN..N
+
+------------------------------------------------------------------------
+STATISTICHE PER LAVORATORE
+------------------------------------------------------------------------
+  Nome      turni  notti  festivi   ore  carico  soddisf
+  A            22      3        4   150      25    1.000
+  B            20      5        0   150      25    1.000
+  C            19      6        3   150      25    1.000
+  D            21      4        2   150      25    0.804
+  E            25      0        4   150      25    1.000
+  F            20      5        3   150      25    1.000
+  G            18      7        0   150      25    0.732
+  W7           18      7        3   150      25    1.000
+  W8           20      5        4   150      25    1.000
+  W9           18      7        5   150      25    1.000
+  W10          19      6        4   150      25    1.000
+  W11          21      4        5   150      25    1.000
+  W12          18      7        5   150      25    1.000
+
+------------------------------------------------------------------------
+RIEPILOGO EQUITA' (lavoratori con preferenze)
+------------------------------------------------------------------------
+  Soddisfazione minima garantita: 0.732
+  Soddisfazione media:            0.923
+  Soddisfazione massima:          1.000

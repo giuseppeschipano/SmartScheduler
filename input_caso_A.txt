@@ -1,0 +1,11 @@
+# SmartScheduler - File di input - CASO A (13 lavoratori omogenei)
+# Una riga per lavoratore: ID;NOME;FRASE IN LINGUAGGIO NATURALE
+# Le righe che iniziano con # sono commenti.
+# I lavoratori non elencati qui sono creati senza preferenze.
+0;A;Preferisco i turni mattutini ed evito le notti quando possibile.
+1;B;Non voglio assolutamente lavorare nei giorni festivi.
+2;C;Mi adatto a tutto, non ho preferenze particolari.
+3;D;Preferisco il pomeriggio e vorrei evitare i giorni festivi.
+4;E;Tengo molto a fare le mattine e non amo le notti.
+5;F;Vorrei il sabato libero quando possibile.
+6;G;Faccio volentieri le notti ma preferisco evitare i festivi.

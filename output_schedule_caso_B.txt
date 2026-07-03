@@ -1,0 +1,82 @@
+========================================================================
+SMARTSCHEDULER - SCHEDULE FINALE - CASO B
+Orizzonte: 7 dicembre 2026 - 6 gennaio 2027 (31 giorni)
+Turni: M=mattina(8-14) P=pomeriggio(14-20) N=notte(20-8) .=riposo
+========================================================================
+
+------------------------------------------------------------------------
+PREFERENZE ESPRESSE (linguaggio naturale -> estrazione LLM)
+------------------------------------------------------------------------
+  Std-A: "Preferisco le mattine ed evito le notti quando posso."
+      -> desidera turno mattina (intensita' 4)
+      -> evita turno notte (intensita' 2)
+  Std-B: "Non voglio assolutamente i giorni festivi."
+      -> desidera giorno libero (intensita' 2)
+      -> desidera giorno libero (intensita' 3)
+  Std-D: "Preferisco il pomeriggio e non amo i festivi."
+      -> desidera turno pomeriggio (intensita' 3)
+      -> evita festivi (intensita' 4)
+  Std-F: "Vorrei la domenica libera."
+      -> desidera giorno libero (intensita' 4)
+  Spec-E: "Tengo molto a evitare le notti."
+      -> evita turno notte (intensita' 4)
+  Spec-F: "Non sopporto i festivi e preferisco le mattine."
+      -> desidera turno mattina (intensita' 4)
+      -> evita festivi (intensita' 5)
+  Spec-G: "Faccio volentieri le notti."
+      -> desidera turno notte (intensita' 5)
+
+       0123456789012345678901234567890
+        *                **     *    *   (* = giorno festivo)
+  Std-A   [std]  PMN..MPN..N..MMMMM.PMMN..MMM.MM
+  Std-B   [std]  N..PN..N..MPMPN..MMMPN..MMMPN..
+  Std2    [std]  PPPMN...N..MMN..PMPPMPPP.P.N..N
+  Std-D   [std]  P.PPPPPPMN..N..PPP..PPMN..MMMN.
+  Std4    [std]  .N..MPN..MMPPMN..MN..PMPPN..P.N
+  Std-F   [std]  PMPMPM.PMPMMP.MMMMN..N..MN...MM
+  Std6    [std]  MPN..N..PMPPN..PPPMN..MPN..PM.P
+  Std7    [std]  PMPN....MN..MN..PPMMPMPPMMP.MN.
+  Std8    [std]  MPPN..MPPPPN..MM.N..N..MMMPMN..
+  Std9    [std]  .MPPMN..PMMPMMPMN..N..N..MMPN..
+  Std10   [std]  N...PMP.PPN..PPN..PMMMMN..N..PN
+  Std11   [std]  PN..PPMMMMMN..P.N..PN..PPMPN..P
+  Std12   [std]  PPP.M.N..PMMMPPMMN...N..PPN..PN
+  Spec-E  [SPEC] .MMMMN...MPPMMPPN..MMMMN..MPN..
+  Spec-F  [SPEC] .MP.MMN..PMMMMMN..MMMMMMN..M.MM
+  Spec15  [SPEC] PPM.PPMN..PMPMM.MPPN..PPN..N..P
+  Spec-G  [SPEC] MMN..PMMN..N..N..N..PN..MPN..PN
+  Spec17  [SPEC] PPMPN..MPN..N..MMM.PN..PPN..MN.
+  Spec18  [SPEC] MN..PMM.N..MPN..PPPPM..MMMPMP.N
+  Spec19  [SPEC] N..N..PPMPN..PMN..N..PN..PPMPN.
+
+------------------------------------------------------------------------
+STATISTICHE PER LAVORATORE
+------------------------------------------------------------------------
+  Nome      turni  notti  festivi   ore  carico  soddisf
+  Std-A        21      4        4   150      25    1.000
+  Std-B        19      6        3   150      25    1.000
+  Std2         20      5        5   150      25    1.000
+  Std-D        21      4        0   150      25    1.000
+  Std4         19      6        4   150      25    1.000
+  Std-F        22      3        4   150      25    1.000
+  Std6         20      5        4   150      25    1.000
+  Std7         21      4        4   150      25    1.000
+  Std8         20      5        2   150      25    1.000
+  Std9         20      5        3   150      25    1.000
+  Std10        19      6        3   150      25    1.000
+  Std11        20      5        4   150      25    1.000
+  Std12        20      5        3   150      25    1.000
+  Spec-E       21      4        2   150      25    0.667
+  Spec-F       22      3        4   150      25    1.000
+  Spec15       21      4        4   150      25    1.000
+  Spec-G       17      8        3   150      25    0.667
+  Spec17       19      6        3   150      25    1.000
+  Spec18       21      4        5   150      25    1.000
+  Spec19       18      7        2   150      25    1.000
+
+------------------------------------------------------------------------
+RIEPILOGO EQUITA' (lavoratori con preferenze)
+------------------------------------------------------------------------
+  Soddisfazione minima garantita: 0.667
+  Soddisfazione media:            0.905
+  Soddisfazione massima:          1.000
